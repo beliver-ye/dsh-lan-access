@@ -1,0 +1,43 @@
+{
+  "name": "dsh-lan-access",
+  "version": "0.1.0",
+  "private": true,
+  "description": "把桌面 GUI 暴露到局域网，手机配对后实时接管同一会话",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "lib/qr.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "author": "beliver-ye",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beliver-ye/dsh-lan-access.git"
+  },
+  "homepage": "https://github.com/beliver-ye/dsh-lan-access#readme"
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "局域网访问",
+    "description": "另开一个局域网监听器，手机输入配对码后接管当前 GUI：同一个 Host、同一个会话，实时继续作业。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "LAN access",
+    "description": "Adds a LAN listener so a phone can pair and take over the same GUI, session, and running work.",
+    "detail": "docs/DETAIL.md"
+  }
+}

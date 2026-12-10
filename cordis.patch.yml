@@ -1,0 +1,11 @@
+# lan-access bundle patch：在 loopback 之外再开一个局域网监听器，供手机配对接管。
+- insert:
+    - id: lan-access
+      name: 'dsh-lan-access'
+      config:
+        enabled: true
+        port: 3880
+        bindHost: ''
+        maxSessions: 2
+        publicBaseUrl: ''
+

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="LAN access">
+  <rect x="2.5" y="2.5" width="27" height="27" rx="7.5" fill="#2f6fe0"/>
+  <rect x="11" y="8.5" width="10" height="15" rx="2.2" fill="none" stroke="#fff" stroke-width="1.6"/>
+  <path d="M14.6 21.1h2.8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M8.6 15.4a10 10 0 0 1 0-1.6M23.4 15.4a10 10 0 0 0 0-1.6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+</svg>
